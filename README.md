@@ -952,32 +952,6 @@ The project can be extended through the following improvements:
 
 ---
 
-## 👨‍💻 Project Team
-
-**Vishwakarma Institute of Technology, Pune**
-
-Department of Information Technology
-
-Academic Year: 2026–27
-
-| Team Member | Roll Number |
-|---|---:|
-| Shreya Vazarkar | 08 |
-| Oshan Mitkari | 13 |
-| Ajay Avale | 21 |
-| Vaibhav Bhagat | 47 |
-
-**Project Guide:** Prof. Anuja Zade
-
----
-
-## 🙏 Acknowledgements
-
-We sincerely thank our project guide, Prof. Anuja Zade, for her continuous guidance, valuable feedback and encouragement throughout the development of MultilingualSentX.
-
-We also acknowledge the open-source technologies and research contributions that made this project possible, particularly Google Research for MuRIL, Hugging Face for Transformers, the developers of PyTorch, SHAP and LIME, and the communities behind Flask, React, MongoDB and Docker.
-
----
 
 ## 📚 References
 
