@@ -179,9 +179,15 @@ def download_bulk_report(batch_id):
     heading_style = ParagraphStyle(
         "UnicodeHeading", parent=styles["Heading2"], fontName="NotoDevanagari",
     )
+   
     cell_style = ParagraphStyle(
-        "CommentCell", parent=normal_style, fontSize=8, leading=11, wordWrap="CJK",
+        "CommentCell",
+        parent=normal_style,
+        fontSize=8,
+        leading=11,
+        splitLongWords=1,
     )
+
 
     elements.append(Paragraph("MultilingualSentX — Sentiment Analysis Report", title_style))
     elements.append(Paragraph(f"File: {html.escape(str(batch['filename']))}", normal_style))
