@@ -235,3 +235,13 @@ data/processed/*
 .vscode/
 .idea/saved_models/muril_aspect/
 saved_models/
+
+# Generated emoji cache
+fonts/emoji_cache/
+
+# Generated project reports
+MultilingualSentX Project Report.docx
+MultilingualSentX Project Report.pdf
+
+# Temporary training scripts
+TestModuleTrainingScript.txt
